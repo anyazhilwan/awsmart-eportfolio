@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AwSmart · Smart Water for Sulaymaniyah · E-portfolio</title>
+<meta name="description" content="AwSmart: a smart water product for Slemani households and the Sulaymaniyah Water Directorate. Technology Entrepreneurship group project e-portfolio.">
+<style>
+:root{--navy:#0B2545;--teal:#0E7C8C;--aqua:#1FB5C9;--sky:#E8F6F8;--sand:#F2A541;--sandL:#FDF0DC;--ink:#1B2A3A;--muted:#5A6B7B;--line:#DCE6EA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Calibri,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+a{color:var(--teal)}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,37,69,.96);backdrop-filter:blur(6px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:18px;align-items:center;padding:10px 20px;overflow-x:auto;white-space:nowrap}
+nav b{color:#fff;font-size:18px;margin-right:10px}
+nav a{color:#cfe6ea;text-decoration:none;font-size:14px}
+nav a:hover{color:#fff}
+header{position:relative;color:#fff;background:var(--navy) url(assets/city.jpg) center/cover}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,37,69,.95) 35%,rgba(11,37,69,.45))}
+header .in{position:relative;max-width:1100px;margin:auto;padding:90px 20px 80px}
+header h1{font-size:64px;margin:0;line-height:1}
+header p.sub{font-size:24px;color:var(--aqua);margin:12px 0 22px}
+header p{max-width:620px;font-size:18px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--aqua);color:var(--navy);font-weight:700;text-decoration:none}
+.btn.o{background:transparent;border:1.5px solid #cfe6ea;color:#fff}
+section{max-width:1100px;margin:auto;padding:64px 20px}
+section.alt{max-width:none;background:var(--sky)}
+section.alt>.in{max-width:1100px;margin:auto}
+.k{font-size:13px;letter-spacing:.12em;color:var(--teal);font-weight:700;text-transform:uppercase}
+h2{font-size:34px;color:var(--navy);margin:6px 0 18px;line-height:1.15}
+h3{color:var(--navy);margin:0 0 6px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.card.s{background:var(--sandL);border-color:#f3dfbd}
+.big{font-size:38px;font-weight:700;color:var(--teal);line-height:1}
+.card.s .big{color:#B86E14}
+.muted{color:var(--muted);font-size:14px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:var(--navy);color:#fff}
+td.r,th.r{text-align:right}
+tr.t td{font-weight:700;background:var(--sky)}
+.phones{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.phones figure{margin:0;text-align:center}
+.phones img{width:100%;border-radius:14px;box-shadow:0 6px 18px rgba(11,37,69,.15)}
+figure figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+img.wide{width:100%;border-radius:12px;border:1px solid var(--line)}
+video{width:100%;border-radius:12px;background:#000}
+.steps{counter-reset:s;display:grid;gap:10px}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.dl a{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);background:#fff}
+.dl a:hover{border-color:var(--teal)}
+.dl a span{color:var(--teal);font-weight:700}
+footer{background:var(--navy);color:#cfe6ea;text-align:center;padding:30px 20px;font-size:14px}
+@media (max-width:700px){header h1{font-size:44px}.phones{grid-template-columns:repeat(2,1fr)}h2{font-size:28px}}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>AwSmart</b>
+<a href="#problem">Problem</a><a href="#product">Product</a><a href="#prototype">Prototype</a><a href="#video">Video</a><a href="#research">Research</a><a href="#business">Business</a><a href="#finance">Finance</a><a href="#plan">Plan</a><a href="#files">Files</a><a href="#team">Team</a></div></nav>
+
+<header><div class="in">
+<h1>AwSmart</h1>
+<p class="sub">Smart water for Sulaymaniyah homes and the city</p>
+<p>A new product that fills a family's roof tank automatically when city water arrives, warns about leaks, and gives the Sulaymaniyah Water Directorate live data to stop losing water. <i>"Aw"</i> means water in Kurdish.</p>
+<p class="muted" style="color:#cfe6ea">Technology Entrepreneurship · Group Assignment: New Product Development (NPD) · December 2026</p>
+<div class="btns"><a class="btn" href="files/AwSmart-NPD-Report.pdf">Read the report (PDF)</a><a class="btn o" href="files/AwSmart-Presentation.pptx">Presentation (PPTX)</a><a class="btn o" href="#video">Watch the video</a></div>
+</div></header>
+
+<section id="problem">
+<div class="k">02 · Problem</div>
+<h2>Not enough water, and much of it is lost</h2>
+<div class="grid g4">
+<div class="card"><div class="big">480,000 m³</div><p>needed in Slemani every day, but only about <b>250,000 m³</b> is supplied (964media, 2025).</p></div>
+<div class="card"><div class="big">35%+</div><p>of the province's water is wasted before it is billed (Rudaw, 2021).</p></div>
+<div class="card"><div class="big">2–5 days</div><p>between water deliveries in most areas, with no warning of when it will come.</p></div>
+<div class="card"><div class="big">By hand</div><p>meters are read manually, so bills are estimated and leaks stay hidden.</p></div>
+</div>
+<p style="margin-top:20px">Families wake at night to switch on their pumps, tanks overflow, and pumps burn out running dry. The problem is not only too little water: nobody can <i>see</i> the water.</p>
+</section>
+
+<section class="alt" id="product"><div class="in">
+<div class="k">01 · 03 · Product and innovation</div>
+<h2>One platform, three parts</h2>
+<div class="grid g3">
+<div class="card"><h3>AwSmart Home Kit · $59</h3><p>Tank-level sensor, inlet flow sensor and pump controller. The pump starts when city water arrives and stops at 95% full.</p></div>
+<div class="card"><h3>AwSmart App · free</h3><p>Tank level, next supply time, usage, leak alerts and bills in Kurdish, Arabic and English. AwSmart Plus: $1.50 a month.</p></div>
+<div class="card"><h3>AwSmart Network</h3><p>Smart meters, pipe sensors and a dashboard for the Water Directorate. $120 per meter + $0.50 per meter per month.</p></div>
+</div>
+<h3 style="margin-top:28px">How it works</h3>
+<div class="grid g4">
+<div class="card"><b>1 · Sense</b><br>Sensors measure the tank, the pipe and the meter.</div>
+<div class="card"><b>2 · Send</b><br>Data travels by Wi-Fi, or LoRaWAN and 4G.</div>
+<div class="card"><b>3 · Analyse</b><br>The cloud finds leaks (e.g. flow at 3 a.m.) and plans supply.</div>
+<div class="card"><b>4 · Act</b><br>The pump switches itself; alerts reach families and staff.</div>
+</div>
+<p style="margin-top:18px"><b>What is new:</b> imported smart-water products assume water is always in the pipe. AwSmart is built for intermittent supply, roof tanks and pumps, speaks local languages, and serves families and the Directorate on one platform.</p>
+<figure style="margin:26px 0 0"><img class="wide" src="assets/storyboard.png" alt="Storyboard of one Slemani family's day with AwSmart"><figcaption>Storyboard: one family's day with AwSmart.</figcaption></figure>
+</div></section>
+
+<section id="prototype">
+<div class="k">Prototype · mock-up</div>
+<h2>The AwSmart app</h2>
+<div class="phones">
+<figure><img src="assets/Home.png" alt="Home screen"><figcaption>Home</figcaption></figure>
+<figure><img src="assets/Usage.png" alt="Usage screen"><figcaption>Usage</figcaption></figure>
+<figure><img src="assets/Tank.png" alt="Tank and pump screen"><figcaption>Tank &amp; pump</figcaption></figure>
+<figure><img src="assets/Alerts.png" alt="Alerts screen"><figcaption>Alerts</figcaption></figure>
+<figure><img src="assets/Bill.png" alt="Bill screen"><figcaption>Bill</figcaption></figure>
+</div>
+<h3 style="margin-top:30px">The same app in Kurdish · ئەپەکە بە کوردی</h3>
+<p>Tap the language button to switch between English and Kurdish (Sorani, right-to-left).</p>
+<div class="phones" dir="rtl">
+<figure><img src="assets/Home-ku.png" alt="Home screen in Kurdish"><figcaption>سەرەکی</figcaption></figure>
+<figure><img src="assets/Usage-ku.png" alt="Usage screen in Kurdish"><figcaption>بەکارهێنان</figcaption></figure>
+<figure><img src="assets/Tank-ku.png" alt="Tank and pump screen in Kurdish"><figcaption>تانک و ماتۆڕ</figcaption></figure>
+<figure><img src="assets/Alerts-ku.png" alt="Alerts screen in Kurdish"><figcaption>ئاگادارییەکان</figcaption></figure>
+<figure><img src="assets/Bill-ku.png" alt="Bill screen in Kurdish"><figcaption>پسوولە</figcaption></figure>
+</div>
+<h2 style="margin-top:40px">The Water Directorate dashboard</h2>
+<figure style="margin:0"><img class="wide" src="assets/dashboard.png" alt="Staff dashboard prototype"><figcaption>Live losses by zone, leak alerts sent to repair teams, and fair supply schedules. Sample data for the planned 1,000-meter pilot.</figcaption></figure>
+</section>
+
+<section class="alt" id="video"><div class="in">
+<div class="k">Concept video</div>
+<h2>AwSmart in one minute</h2>
+<video controls preload="metadata" poster="assets/poster.png"><source src="files/AwSmart-video.mp4" type="video/mp4">Your browser cannot play this video. <a href="files/AwSmart-video.mp4">Download it</a>.</video>
+</div></section>
+
+<section id="research">
+<div class="k">06 · Market research</div>
+<h2>What 33 Slemani households told us</h2>
+<p>Bilingual Kurdish–English questionnaire on Google Forms, 13–14 December 2026.</p>
+<div class="grid g3">
+<div class="card"><div class="big">73%</div><p>have woken at night to switch on the pump</p></div>
+<div class="card"><div class="big">88%</div><p>had a tank overflow or a pump burn out</p></div>
+<div class="card"><div class="big">85%</div><p>do not always know when water will come</p></div>
+<div class="card s"><div class="big">91%</div><p>rate the app 4 or 5 out of 5</p></div>
+<div class="card s"><div class="big">61%</div><p>would buy the kit (39% maybe, 0% no)</p></div>
+<div class="card s"><div class="big">82%</div><p>would pay 75,000 IQD or more</p></div>
+</div>
+<figure style="margin:26px 0 0"><img class="wide" src="assets/survey-charts.png" alt="Charts of the survey answers"><figcaption>Full answers, number of households out of 33. The sample is small and was shared through our contacts; we will grow it to 100+ homes before launch.</figcaption></figure>
+<div style="display:flex;gap:16px;align-items:center;margin-top:20px"><img src="assets/qr.png" alt="QR code to the survey" width="110"><p>Scan to see the survey, or <a href="https://docs.google.com/forms/d/e/1FAIpQLSdqGqGT9OpKC4lelA6hvFvjFJuNEtyUz7tUKQkk9U-RDYdDig/viewform">open the form</a>.</p></div>
+<h3 style="margin-top:30px">Competitors</h3>
+<table>
+<tr><th>Competitor</th><th>Weakness for Slemani</th><th>AwSmart's difference</th></tr>
+<tr><td>Global meter makers (Kamstrup, Itron, Diehl)</td><td>Expensive, big tenders, no tank or pump features</td><td>Local integrator with app, support and pump control</td></tr>
+<tr><td>Flume 2 (USA)</td><td>$199–249, needs a readable meter, no pump control</td><td>One third of the price, built for tanks</td></tr>
+<tr><td>Float switches (local shops)</td><td>No data, alerts or schedule</td><td>Same convenience plus information</td></tr>
+<tr><td>Today's manual system</td><td>Hidden leaks, estimated bills</td><td>Live data and real bills</td></tr>
+</table>
+</section>
+
+<section class="alt" id="business"><div class="in">
+<div class="k">08 · 09 · Value and business model</div>
+<h2>Two customers, one platform</h2>
+<div class="grid g2">
+<div class="card"><h3>For families</h3><p>Know when water is coming, fill your tank while you sleep, and catch leaks early, for less than the price of a new pump.</p></div>
+<div class="card"><h3>For the Water Directorate</h3><p>See where water is lost, bill what is really used, and plan fair supply schedules.</p></div>
+</div>
+<table style="margin-top:20px">
+<tr><th>Revenue stream</th><th>Who pays</th><th>Price</th></tr>
+<tr><td>Home Kit, installed by a partner plumber</td><td>Household</td><td>$59 (≈ 98,500 IQD)</td></tr>
+<tr><td>AwSmart Plus subscription</td><td>Household</td><td>$1.50 (2,500 IQD) a month</td></tr>
+<tr><td>Smart meter, installed</td><td>Directorate</td><td>$120 per meter</td></tr>
+<tr><td>Gateways and mains sensors</td><td>Directorate</td><td>$1,100 and $500 each</td></tr>
+<tr><td>Platform: cloud, dashboard, support</td><td>Directorate</td><td>$0.50 per meter per month</td></tr>
+</table>
+</div></section>
+
+<section id="finance">
+<div class="k">13 · Financial feasibility</div>
+<h2>Real costs and expected income</h2>
+<div class="grid g2">
+<div>
+<h3>Cost of one Home Kit (real 2026 prices)</h3>
+<table>
+<tr><th>Part</th><th class="r">USD</th></tr>
+<tr><td>ESP32 Wi-Fi board (AliExpress $2.33)</td><td class="r">2.50</td></tr>
+<tr><td>JSN-SR04T waterproof tank sensor (eBay $7.37)</td><td class="r">7.00</td></tr>
+<tr><td>YF-S201 flow sensor (Electropeak $1.70–1.83)</td><td class="r">2.00</td></tr>
+<tr><td>Relay, box, power supply, assembly (estimate)</td><td class="r">12.00</td></tr>
+<tr><td>Shipping, customs, warranty (estimate)</td><td class="r">8.88</td></tr>
+<tr class="t"><td>Cost per kit · price · margin</td><td class="r">32.38 · 59 · 45%</td></tr>
+</table>
+</div>
+<div>
+<h3>Three-year forecast</h3>
+<table>
+<tr><th>USD</th><th class="r">Year 1</th><th class="r">Year 2</th><th class="r">Year 3</th></tr>
+<tr><td>Kits sold</td><td class="r">1,000</td><td class="r">3,000</td><td class="r">6,000</td></tr>
+<tr><td>Directorate meters</td><td class="r">0</td><td class="r">1,000</td><td class="r">5,000</td></tr>
+<tr><td>Revenue</td><td class="r">61,250</td><td class="r">317,350</td><td class="r">1,032,000</td></tr>
+<tr class="t"><td>Net profit</td><td class="r">−25,405</td><td class="r">17,659</td><td class="r">143,519</td></tr>
+</table>
+<p class="muted">Development $15,000 · total funding needed ≈ $40,000 · salaries based on the Iraq average developer pay of ≈ $1,240 a month (World Salaries, 2026). The Home Kit alone roughly breaks even in Year 2.</p>
+</div>
+</div>
+</section>
+
+<section class="alt" id="plan"><div class="in">
+<div class="k">10 · 14 · 15 · Development, risks and plan</div>
+<h2>From prototype to launch</h2>
+<table>
+<tr><th>Phase</th><th>When</th><th>Milestone</th></tr>
+<tr><td>Validate: grow survey to 100+ homes, join Five One Labs, register company</td><td>Jan–Mar 2027</td><td>100+ answers</td></tr>
+<tr><td>Build: 20 working kits, app in three languages, train plumbers</td><td>Apr–Jun 2027</td><td>30-day bench test</td></tr>
+<tr><td>Field test in 20 homes during the summer shortage</td><td>Jul–Sep 2027</td><td>Most testers recommend it</td></tr>
+<tr><td>Launch the Home Kit in Slemani</td><td>Oct 2027</td><td>1,000 kits in Year 1</td></tr>
+<tr><td>Directorate pilot</td><td>Year 2</td><td>1,000 meters in one zone</td></tr>
+<tr><td>Scale: 5,000 more meters; Erbil and Duhok</td><td>Year 3</td><td>10,000 kits, 6,000 meters</td></tr>
+</table>
+<div class="grid g2" style="margin-top:20px">
+<div class="card"><h3>Strengths · Opportunities</h3><p>Built for tanks and pumps; $59 price; local languages; working prototype. Runaki shows smart meters are accepted; Dukan 3 investment; expansion across Iraq.</p></div>
+<div class="card s"><h3>Weaknesses · Threats</h3><p>New brand; small team; imported parts; small survey sample. Government delays; foreign tender winners; heat and power cuts. Biggest risk: a late Directorate contract, so we start with households.</p></div>
+</div>
+</div></section>
+
+<section id="files">
+<div class="k">Deliverables</div>
+<h2>Project files</h2>
+<div class="grid g2 dl">
+<a href="files/AwSmart-NPD-Report.pdf">NPD report (16 pages) <span>PDF</span></a>
+<a href="files/AwSmart-NPD-Report.docx">NPD report <span>Word</span></a>
+<a href="files/AwSmart-Presentation.pptx">Presentation (23 slides) <span>PPTX</span></a>
+<a href="files/AwSmart-Presentation-Script.pdf">Presentation script <span>PDF</span></a>
+<a href="files/AwSmart-video.mp4">Concept video (1 min) <span>MP4</span></a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdqGqGT9OpKC4lelA6hvFvjFJuNEtyUz7tUKQkk9U-RDYdDig/viewform">Household survey <span>Google Form</span></a>
+</div>
+</section>
+
+<section class="alt" id="team"><div class="in">
+<div class="k">Team</div>
+<h2>Who we are</h2>
+<div class="grid g4">
+<div class="card"><h3>Anya Zhilwan</h3><p class="muted">Introduction, problem, product, prototype, video and conclusion</p></div>
+<div class="card"><h3>Azeez Ismail</h3><p class="muted">Opportunity, target market, market research and competitors</p></div>
+<div class="card"><h3>Dyare Jabar</h3><p class="muted">Value proposition, business model, NPD process and technical feasibility</p></div>
+<div class="card"><h3>Vanya Sardar</h3><p class="muted">Marketing, financial feasibility, SWOT and implementation plan</p></div>
+</div>
+<p class="muted" style="margin-top:20px"><b>Use of AI:</b> we used Claude (Anthropic) to help research, draft and design parts of this project, including the report, slides, prototype screens and video. All content was reviewed by the group; details are in Appendix C of the report.</p>
+</div></section>
+
+<footer>AwSmart · Every drop counted, every family informed. · Technology Entrepreneurship group project, December 2026</footer>
+</body>
+</html>
